@@ -1,0 +1,4 @@
+exclude:
+  - admin.html
+  - admin.js
+  - script.js
