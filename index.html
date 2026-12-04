@@ -6,8 +6,8 @@
   <meta name="theme-color" content="#f7f5ee">
   <meta name="description" content="Усадьба «Кедровый дворик» на Телецком озере. Фотографии и цены номеров, телефоны для бронирования. Артыбаш, Садовая, 1а.">
   <title>Кедровый дворик — усадьба на Телецком озере</title>
-  <link rel="stylesheet" href="style.css">
-  <script src="gallery.js" defer></script>
+  <link rel="stylesheet" href="style.css?v=2">
+  <script src="gallery.js?v=2" defer></script>
 </head>
 <body>
   <a class="skip" href="#rooms">Перейти к номерам</a>
@@ -217,7 +217,10 @@
       <h2 id="photo-title"></h2>
       <form method="dialog"><button class="icon-button" autofocus type="submit" aria-label="Закрыть фотографии">×</button></form>
     </div>
-    <img class="dialog-photo" alt="">
+    <div class="dialog-frame">
+      <img class="dialog-photo" alt="" draggable="false" hidden>
+      <p class="photo-message" role="status" hidden></p>
+    </div>
     <div class="dialog-controls">
       <button class="icon-button previous" type="button" aria-label="Предыдущая фотография">‹</button>
       <p class="photo-status" role="status"></p>
